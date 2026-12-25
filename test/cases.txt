@@ -1,0 +1,51 @@
+Hello, this is FreeTTS speaking on Android.
+The quick brown fox jumps over the lazy dog.
+I am blind and I use TalkBack every day.
+Please read this message aloud so I can hear it.
+Kevin speaks with a clear American English accent.
+This engine runs completely offline on the phone.
+The time is 3:45 PM.
+The meeting starts at 9:00 and ends at 11:30.
+I was born on August 21, 2000.
+December 25, 2026 is a Friday.
+The invoice total is $1,234.56.
+That costs $5 and 99 cents.
+He paid $1,000,000 for the house.
+There are 1,234,567 items in the warehouse.
+The year 1999 was a good year.
+She scored 42 points in game 7.
+Call me at 555-1234 after 6.
+My number is 9847012345.
+Route 66 is famous.
+He owns 3 cats, 2 dogs, and 1 parrot.
+Wait... really? Yes! Absolutely.
+What is this - a test, or the real thing?
+He said, "I will be there by noon."
+Parentheses (like these) should be spoken.
+Hyphenated-words and re-entry are common.
+The U.S.A. and the U.K. are both mentioned.
+NASA launched the Apollo 11 mission.
+IBM and AT&T are companies.
+Dr. Smith lives on Main St.
+Mr. and Mrs. Jones arrived early.
+Chapter IV explains the rules.
+King Henry VIII had six wives.
+I read 1/2 of the book.
+Add 3/4 of a cup of sugar.
+The 1st, 2nd, and 3rd places won medals.
+This is the 21st century.
+Read the file named README.TXT now.
+Use version 1.4.0 of the add-on.
+Email me at muhammedmuthu888@gmail.com please.
+Visit github.com/muhammedmusthafarvedappal for the source.
+The temperature is -5 degrees outside.
+It grew by 12.5 percent last year.
+Mixed CASE words like iPhone and eBay are tricky.
+A single letter a appears here.
+The symbol & means and, and % means percent.
+This sentence is a long one, and it keeps going, with many commas, several clauses, and a few numbers like 17 and 2026, so that the utterance splitter has to break it into more than one piece and the synthesiser has to keep the prosody sensible from beginning to end without dropping anything at the boundary.
+Numbers 0 1 2 3 4 5 6 7 8 9 ten eleven twelve.
+Zero 0 and 007 and 0999 and 1000000000000.
+A phone number 98470 12345 with a space.
+Dates like 21/08/2000 and 08-21-2000 and 2000-08-21.
+The first sentence ends here. The second one follows. And a third one after that.

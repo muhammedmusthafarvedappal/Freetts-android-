@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreeTTS</string>
+
+    <string name="about">About</string>
+    <string name="close">Close</string>
+
+    <string name="voice_label">Voice</string>
+    <string name="voice_kevin16">Kevin, 16 kilohertz</string>
+    <string name="voice_kevin8">Kevin, 8 kilohertz</string>
+
+    <string name="pitch_label">Pitch</string>
+    <string name="rate_label">Speed</string>
+    <string name="pitch_value">Pitch: %1$d</string>
+    <string name="rate_value">Speed: %1$d</string>
+
+    <string name="test">Test voice</string>
+    <string name="text_hint">Type or paste text here</string>
+    <string name="speak">Speak</string>
+    <string name="stop">Stop</string>
+    <string name="tts_settings">Android text to speech settings</string>
+
+    <string name="test_sentence">This is the FreeTTS voice reading a test sentence at the current pitch and speed.</string>
+    <string name="loading_voice">Loading the voice, please wait</string>
+    <string name="speaking">Speaking</string>
+    <string name="stopped">Stopped</string>
+    <string name="nothing_to_say">There is no text to speak</string>
+    <string name="engine_failed">The engine could not start. Check the voice data.</string>
+    <string name="no_tts_settings">No text to speech settings screen found on this device</string>
+    <string name="share_log">Share the engine log</string>
+    <string name="log_empty">The engine log is empty</string>
+    <string name="safe_mode">The engine is turned off</string>
+
+    <string name="about_title">About FreeTTS</string>
+    <string name="about_text">FreeTTS is an offline English text to speech engine for Android. The voices are built into the app, so nothing is downloaded and no connection is needed. It appears in the phone\'s text to speech settings, so TalkBack and any other app can use it.\n\nEmail:\nmuhammedmuthu888@gmail.com\n\nGitHub:\nhttps://github.com/muhammedmusthafarvedappal</string>
+</resources>
